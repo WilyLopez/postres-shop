@@ -21,7 +21,6 @@ function App() {
         <main>
           <Header
             alAbrirCarrito={() => setCarritoAbierto(true)}
-            alAbrirModal={abrirModalConfirmacion}
           />
 
           <section

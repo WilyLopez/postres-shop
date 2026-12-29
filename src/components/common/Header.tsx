@@ -2,10 +2,9 @@ import Button from '../ui/Button'
 
 interface HeaderProps {
   alAbrirCarrito: () => void
-  alAbrirModal: () => void
 }
 
-function Header({ alAbrirCarrito, alAbrirModal }: HeaderProps) {
+function Header({ alAbrirCarrito }: HeaderProps) {
   return (
     <header className="mb-8 flex flex-wrap items-center justify-between gap-4">
       <h1 className="text-[2.5rem] leading-tight font-bold text-rose-900">
@@ -13,9 +12,6 @@ function Header({ alAbrirCarrito, alAbrirModal }: HeaderProps) {
       </h1>
 
       <div className="flex items-center gap-3">
-        <Button variante="contorno" tamano="sm" onClick={alAbrirModal}>
-          Ver confirmación
-        </Button>
 
         <Button
           variante="secundario"
