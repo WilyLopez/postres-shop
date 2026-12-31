@@ -1,0 +1,121 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "nombre": "Waffle con frutos rojos",
+      "categoria": "Waffle",
+      "precio": 6.5,
+      "descripcion": "Waffle belga recién horneado, crujiente por fuera y suave por dentro, servido con fresas frescas, arándanos y un ligero toque de azúcar glas.",
+      "imagenes": {
+        "movil": "/assets/images/image-waffle-mobile.jpg",
+        "tableta": "/assets/images/image-waffle-tablet.jpg",
+        "escritorio": "/assets/images/image-waffle-desktop.jpg",
+        "miniatura": "/assets/images/image-waffle-thumbnail.jpg"
+      }
+    },
+    {
+      "id": "2",
+      "nombre": "Crème Brûlée de vainilla",
+      "categoria": "Crème Brûlée",
+      "precio": 7.0,
+      "descripcion": "Crema sedosa de vainilla natural de Madagascar cubierta con una fina capa de caramelo crujiente recién flameado.",
+      "imagenes": {
+        "movil": "/assets/images/image-creme-brulee-mobile.jpg",
+        "tableta": "/assets/images/image-creme-brulee-tablet.jpg",
+        "escritorio": "/assets/images/image-creme-brulee-desktop.jpg",
+        "miniatura": "/assets/images/image-creme-brulee-thumbnail.jpg"
+      }
+    },
+    {
+      "id": "3",
+      "nombre": "Surtido de cinco macarons",
+      "categoria": "Macaron",
+      "precio": 8.0,
+      "descripcion": "Selección artesanal de cinco macarons franceses con merengue de almendra y rellenos suaves de pistacho, limón, vainilla, frambuesa y chocolate.",
+      "imagenes": {
+        "movil": "/assets/images/image-macaron-mobile.jpg",
+        "tableta": "/assets/images/image-macaron-tablet.jpg",
+        "escritorio": "/assets/images/image-macaron-desktop.jpg",
+        "miniatura": "/assets/images/image-macaron-thumbnail.jpg"
+      }
+    },
+    {
+      "id": "4",
+      "nombre": "Tiramisú clásico",
+      "categoria": "Tiramisú",
+      "precio": 5.5,
+      "descripcion": "Capas de bizcocho humedecidos en café espresso, intercaladas con crema de queso mascarpone y espolvoreadas con cacao puro.",
+      "imagenes": {
+        "movil": "/assets/images/image-tiramisu-mobile.jpg",
+        "tableta": "/assets/images/image-tiramisu-tablet.jpg",
+        "escritorio": "/assets/images/image-tiramisu-desktop.jpg",
+        "miniatura": "/assets/images/image-tiramisu-thumbnail.jpg"
+      }
+    },
+    {
+      "id": "5",
+      "nombre": "Baklava de pistacho",
+      "categoria": "Baklava",
+      "precio": 4.0,
+      "descripcion": "Crujientes láminas de masa filo rellenas de pistachos tostados y bañadas en un almíbar ligero de miel y azahar.",
+      "imagenes": {
+        "movil": "/assets/images/image-baklava-mobile.jpg",
+        "tableta": "/assets/images/image-baklava-tablet.jpg",
+        "escritorio": "/assets/images/image-baklava-desktop.jpg",
+        "miniatura": "/assets/images/image-baklava-thumbnail.jpg"
+      }
+    },
+    {
+      "id": "6",
+      "nombre": "Pay de merengue y limón",
+      "categoria": "Pay",
+      "precio": 5.0,
+      "descripcion": "Base quebrada artesanal rellena de crema ácida de limón fresco y coronada con un merengue suave ligeramente dorado.",
+      "imagenes": {
+        "movil": "/assets/images/image-meringue-mobile.jpg",
+        "tableta": "/assets/images/image-meringue-tablet.jpg",
+        "escritorio": "/assets/images/image-meringue-desktop.jpg",
+        "miniatura": "/assets/images/image-meringue-thumbnail.jpg"
+      }
+    },
+    {
+      "id": "7",
+      "nombre": "Pastel Red Velvet",
+      "categoria": "Pastel",
+      "precio": 4.5,
+      "descripcion": "Bizcocho esponjoso de terciopelo rojo con un sutil toque de cacao, cubierto con betún cremoso de queso y fresas frescas.",
+      "imagenes": {
+        "movil": "/assets/images/image-cake-mobile.jpg",
+        "tableta": "/assets/images/image-cake-tablet.jpg",
+        "escritorio": "/assets/images/image-cake-desktop.jpg",
+        "miniatura": "/assets/images/image-cake-thumbnail.jpg"
+      }
+    },
+    {
+      "id": "8",
+      "nombre": "Brownie de caramelo salado",
+      "categoria": "Brownie",
+      "precio": 4.5,
+      "descripcion": "Brownie húmedo de chocolate oscuro con nueces pecanas, servido con salsa de caramelo salado y una bola de helado de vainilla.",
+      "imagenes": {
+        "movil": "/assets/images/image-brownie-mobile.jpg",
+        "tableta": "/assets/images/image-brownie-tablet.jpg",
+        "escritorio": "/assets/images/image-brownie-desktop.jpg",
+        "miniatura": "/assets/images/image-brownie-thumbnail.jpg"
+      }
+    },
+    {
+      "id": "9",
+      "nombre": "Panna Cotta de vainilla",
+      "categoria": "Panna Cotta",
+      "precio": 6.5,
+      "descripcion": "Postre italiano tradicional de crema cocida con vainilla y leche de coco, acompañado de frutos rojos.",
+      "imagenes": {
+        "movil": "/assets/images/image-panna-cotta-mobile.jpg",
+        "tableta": "/assets/images/image-panna-cotta-tablet.jpg",
+        "escritorio": "/assets/images/image-panna-cotta-desktop.jpg",
+        "miniatura": "/assets/images/image-panna-cotta-thumbnail.jpg"
+      }
+    }
+  ]
+}

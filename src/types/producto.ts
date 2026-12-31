@@ -6,9 +6,10 @@ export interface ImagenesProducto {
 }
 
 export interface Producto {
-  id: number
+  id: string | number
   nombre: string
   categoria: string
   precio: number
+  descripcion?: string
   imagenes: ImagenesProducto
 }
