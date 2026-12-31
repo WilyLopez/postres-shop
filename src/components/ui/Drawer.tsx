@@ -1,5 +1,5 @@
-import { useEffect } from 'react'
 import type { ReactNode } from 'react'
+import { useBloqueoOverlay } from '../../hooks/useBloqueoOverlay'
 
 interface DrawerProps {
   estaAbierto: boolean
@@ -16,26 +16,7 @@ function Drawer({
   etiquetaCierre = 'Cerrar panel',
   children,
 }: DrawerProps) {
-  useEffect(() => {
-    if (!estaAbierto) {
-      return
-    }
-
-    const overflowAnterior = document.body.style.overflow
-    document.body.style.overflow = 'hidden'
-
-    const manejarTeclaEscape = (evento: KeyboardEvent) => {
-      if (evento.key === 'Escape') {
-        alCerrar()
-      }
-    }
-
-    window.addEventListener('keydown', manejarTeclaEscape)
-    return () => {
-      document.body.style.overflow = overflowAnterior
-      window.removeEventListener('keydown', manejarTeclaEscape)
-    }
-  }, [estaAbierto, alCerrar])
+  useBloqueoOverlay(estaAbierto, alCerrar)
 
   if (!estaAbierto) {
     return null
