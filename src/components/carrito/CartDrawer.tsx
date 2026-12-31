@@ -58,7 +58,10 @@ function CartDrawer({
 
   return (
     <>
-      <aside aria-label="Resumen del carrito" className="w-full lg:block">
+      <aside
+        aria-label="Resumen del carrito"
+        className="hidden w-full lg:sticky lg:top-8 lg:block"
+      >
         {contenidoCarrito}
       </aside>
 
